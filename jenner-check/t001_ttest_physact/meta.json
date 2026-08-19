@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ttest_physact",
+  "source_file": "exercises/running.sas",
+  "source_blob_sha": "002b3787eb9773e43ac6482a286abdad3acb4453",
+  "source_commit": "02f2a35ffbab289eedbf65117f0e1a9550c3bd27",
+  "notes": "PROC TTEST exercise on PhyAct/EnergyIntake; original relied on a WORK dataset loaded interactively during the live workshop and defined no DATA= source anywhere in the repo, so a 12-row mock dataset with matching columns was added as a preceding DATA step. PROC TTEST logic and VAR list otherwise unmodified."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_means_freq_healthdata",
+  "source_file": "exercises/testing.sas",
+  "source_blob_sha": "ce3e4caadc8df31095fd4003fe8c4e57e21d217e",
+  "source_commit": "02f2a35ffbab289eedbf65117f0e1a9550c3bd27",
+  "notes": "PROC MEANS + PROC FREQ + closing DATA step exercise on a small health-survey schema (height/weight/edu/glasses/sex/bmi/vitd). Original referenced an undefined WORK dataset (olddatasetname) loaded interactively during the workshop; a 10-row mock dataset with matching columns was added as a preceding DATA step named olddatasetname so the DATA-step SET/derivation logic runs unmodified. Added a trailing PROC PRINT (not in the original) so the captured run visibly demonstrates the derived y=0 column; all original PROC/DATA logic otherwise unmodified. part1/exercises/testing.sas is a near-duplicate of the same MEANS+FREQ+DATA-step technique on a smaller x/y schema and was intentionally not shipped as a separate bundle per the one-bundle-per-technique diversity rule."
+}
